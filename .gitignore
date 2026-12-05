@@ -1,0 +1,17 @@
+# Ничего лишнего в репозиторий не попадает:
+*.xlsx
+*.XLSX
+*.xls
+*.XLS
+*.XLSM
+*.xlsm
+*.json
+*.py
+!publish.py
+.nnr_key
+plain/
+nnr_*
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
